@@ -2,7 +2,7 @@
 
 Plugin `address` para o [OxidStore](https://github.com/oxid-store/oxid-store). Preenche o endereço do cliente a partir do CEP usando o [ViaCEP](https://viacep.com.br). Escrito em TypeScript com o Extism JS PDK.
 
-**Requisito:** uma versão do OxidStore com suporte ao tipo de plugin `address`.
+**Requisito:** OxidStore `0.0.3-alpha` ou superior.
 
 ## Build
 
