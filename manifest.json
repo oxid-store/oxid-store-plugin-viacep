@@ -1,0 +1,9 @@
+{
+  "slug": "viacep",
+  "name": "ViaCEP (consulta de CEP)",
+  "version": "0.1.0",
+  "author": "OxidStore",
+  "type": "address",
+  "permissions": ["viacep.com.br"],
+  "config_schema": []
+}

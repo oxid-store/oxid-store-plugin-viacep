@@ -1,0 +1,14 @@
+{
+  "name": "oxid-store-plugin-viacep",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "./build.sh",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@extism/js-pdk": "1.1.1",
+    "esbuild": "0.28.2",
+    "typescript": "5.9.3"
+  }
+}
